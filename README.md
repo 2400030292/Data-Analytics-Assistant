@@ -53,14 +53,6 @@ streamlit run app.py
 
 The application will launch in your default web browser at `http://localhost:8501`.
 
-## Deployment
-
-To deploy this application:
-1. Push the code to a GitHub repository.
-2. Sign in to [Streamlit Community Cloud](https://streamlit.io/cloud).
-3. Connect your GitHub account and select this repository.
-4. Add your `GOOGLE_API_KEY` in the Streamlit Cloud Secrets management section.
-5. Deploy!
 
 ## License
 MIT License
